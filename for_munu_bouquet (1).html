@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>For Munu ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;
+font-family:Georgia,'Times New Roman',serif;color:#6f2945;
+background:radial-gradient(circle at 15% 15%,#fff 0 8%,transparent 30%),
+linear-gradient(145deg,#ffe5ef,#fff4e8 55%,#f9d8e7);overflow-x:hidden}
+.card{width:min(100%,470px);text-align:center;padding:30px 22px 28px;border:1px solid #ffffffb8;
+border-radius:30px;background:#ffffffb8;box-shadow:0 18px 55px #9d496326;backdrop-filter:blur(8px)}
+.small{font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#b45b7c}
+h1{font-size:clamp(35px,9vw,48px);margin:10px 0 4px;color:#a83260}
+.sub{font:14px Arial,sans-serif;color:#a66b80;margin:0 0 12px}
+.bouquet{position:relative;height:280px;margin:0 auto 10px;max-width:330px;display:flex;justify-content:center;align-items:flex-start}
+.flowers{position:absolute;top:10px;left:0;right:0;font-size:53px;line-height:1.55;filter:drop-shadow(0 5px 4px #a44b6b26);animation:float 3s ease-in-out infinite}
+.flowers span{display:inline-block;margin:0 -3px;animation:sway 3s ease-in-out infinite}
+.flowers span:nth-child(even){animation-delay:.4s}
+.wrap{position:absolute;top:145px;width:180px;height:118px;background:linear-gradient(135deg,#f6b2c8,#d96b91);clip-path:polygon(0 0,100% 0,75% 100%,25% 100%);border-radius:8px;opacity:.92}
+.wrap:after{content:"";position:absolute;left:50%;top:0;height:100%;width:3px;background:#ffe1eb;transform:rotate(9deg)}
+.ribbon{position:absolute;top:157px;font-size:42px;filter:drop-shadow(0 3px 2px #7c31504d)}
+.stems{position:absolute;top:120px;font-size:43px;letter-spacing:-13px;color:#5b9b65;opacity:.9}
+.note{margin:12px auto 0;padding:18px 16px;border-radius:18px;background:#fff5f8;border:1px solid #f7d4e0;
+font-size:20px;line-height:1.55;white-space:pre-line}
+.from{font:14px Arial,sans-serif;color:#a45a78;margin-top:17px}
+.heart{display:inline-block;animation:beat 1s infinite}
+button{margin-top:20px;border:0;border-radius:999px;padding:13px 22px;background:#b83e6b;color:white;font:15px Arial,sans-serif;box-shadow:0 7px 18px #b83e6b35}
+#surprise{display:none;margin-top:14px;font-size:18px;color:#b83264}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes beat{50%{transform:scale(1.25)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="small">A little gift for you</div>
+  <h1>For Munu <span class="heart">❤️</span></h1>
+  <p class="sub">A bouquet made with love</p>
+  <div class="bouquet" aria-label="A colourful mixed flower bouquet">
+    <div class="flowers"><span>🌹</span><span>🌷</span><span>🌼</span><br><span>🌸</span><span>🌻</span><span>💐</span></div>
+    <div class="stems">🌿 🌿 🌿</div>
+    <div class="wrap"></div><div class="ribbon">🎀</div>
+  </div>
+  <div class="note">kam kori kori bohut vagar lgsi saage eitu lua moi bonai disu
+I Love You munu ❤️</div>
+  <div class="from">Made just for you, Munu <span class="heart">💕</span></div>
+  <button onclick="document.getElementById('surprise').style.display='block';this.textContent='Always yours ❤️'">Tap for a little surprise</button>
+  <div id="surprise">You deserve all the flowers in the world. 🌷🌹💗</div>
+</main>
+</body>
+</html>
